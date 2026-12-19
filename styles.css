@@ -22,9 +22,9 @@ h1 { margin: 4px 0; font-size: clamp(30px, 6vw, 46px); color: var(--wine); font-
 .sub { margin: 0; color: var(--muted); font-size: 16px; }
 
 .letters { width: min(1080px, 100%); margin: 18px auto 0; padding: 0 12px; }
-.letter-bar { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; }
+.letter-bar { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
 .letter-bar button {
-  width: 36px; height: 38px; border-radius: 8px; border: 1px solid var(--line);
+  width: 35px; height: 38px; border-radius: 8px; border: 1px solid var(--line);
   background: var(--card); color: var(--ink); font: 700 17px var(--serif); cursor: pointer;
 }
 .letter-bar button:hover { border-color: var(--gold); }

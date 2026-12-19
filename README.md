@@ -4,6 +4,8 @@
 
 教文青學莎士比亞經典詞彙：A 到 Z 各一個詞彙，每個詞彙配一句劇本金句、整句中文翻譯、印象派油畫風格配圖，以及詞彙讀音和金句朗讀兩個 mp3。
 
+**線上網址：** https://u11517015-alt.github.io/shakespeare-words/
+
 ## 使用方式
 - 本機：直接雙擊 `index.html`。
 - 線上：整個資料夾上傳到 GitHub，開啟 GitHub Pages 即可。

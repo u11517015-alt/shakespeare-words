@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>莎士比亞 A to Z｜經典詞彙教學</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <p class="kicker">Shakespeare from A to Z</p>
+    <h1>莎士比亞 A to Z</h1>
+    <p class="sub">二十六個字母，二十六個詞，每個詞都藏在一句劇本金句裡。</p>
+  </header>
+
+  <nav class="letters" aria-label="選擇字母">
+    <div id="letterBar" class="letter-bar"></div>
+  </nav>
+
+  <main class="card" id="card" aria-live="polite">
+    <figure class="art">
+      <img id="art" alt="">
+      <figcaption id="artNote" class="art-note" hidden>這張圖片還沒放進 assets/images 資料夾，或檔名不符。</figcaption>
+    </figure>
+
+    <section class="text">
+      <div class="headline">
+        <span class="big-letter" id="bigLetter">A</span>
+        <div>
+          <h2 id="word">ambition</h2>
+          <p class="zh" id="zh">野心</p>
+        </div>
+      </div>
+
+      <button class="play" id="playWord" type="button" data-kind="word">
+        <span class="icon" aria-hidden="true">▶</span> 聽詞彙
+      </button>
+
+      <blockquote class="quote">
+        <p class="en" id="quote"></p>
+        <p class="zh-quote" id="quoteZh"></p>
+        <footer id="source"></footer>
+      </blockquote>
+
+      <button class="play" id="playQuote" type="button" data-kind="quote">
+        <span class="icon" aria-hidden="true">▶</span> 聽金句
+      </button>
+
+      <p class="audio-note" id="audioNote" role="status"></p>
+    </section>
+  </main>
+
+  <div class="pager">
+    <button id="prev" type="button">← 上一個</button>
+    <span id="count">1 / 26</span>
+    <button id="next" type="button">下一個 →</button>
+  </div>
+
+  <footer class="foot">
+    李宥儀 · u11517015 · 數位科技概論　｜　金句皆為公有領域的莎士比亞原文　｜　鍵盤：← → 換詞
+  </footer>
+
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
